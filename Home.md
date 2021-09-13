@@ -1,2 +1,2 @@
 Welcome to the authenticate-me wiki!
-![Book.me Database Table](https://postimg.cc/V5nR9rFh)
+![Book.me Database Table](https://i.postimg.cc/bYFBh1Sq/book-Me-Table.png)
