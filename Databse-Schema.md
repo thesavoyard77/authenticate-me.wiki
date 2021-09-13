@@ -5,7 +5,7 @@
 | Column Name | Data Type   |        details        |   
 | ----------- | ----------- |-----------------------|
 | id          | integer     |not null, primary key  |
-| full_name   | Text        |     not null          |
+| username    | Text        |     not null          |
 | email       | text        |        not null       |
 | password    | text, binary|        not null       |
 | created_at  | timestamp   |        not null       |
